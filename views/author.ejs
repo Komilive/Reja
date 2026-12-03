@@ -23,34 +23,205 @@
                         <img src="images/Profile.png"
                          width="156px"
                          height="142px"
-                         alt=""
+                         alt="<%= user.name %>"
                          />
 
                     </div>
 
 
-                    <div class="left_1-2"></div>
-                    <div class="left_1-3"></div>
-                    <div class="left_icons"></div>
+                    <div class="left_1-2"><%=user.name%></div>
+                    <div class="left_1-3"><%=user.profession%></div>
+                    
+                    <div class="left-icons">
+
+    <a class="link_href" href="#">
+        <div class="icon">
+            <img src="/author/icon/Icons-facebook.svg" class="icon-1" />
+        </div>
+    </a>
+
+    <a class="link_href" href="#">
+        <div class="icon">
+            <img src="/author/icon/Icons-instagram.svg" class="icon-1" />
+        </div>
+    </a>
+
+    <a class="link_href" href="#">
+        <div class="icon">
+            <img src="/author/icon/Icons-twitter.svg" class="icon-1" />
+        </div>
+    </a>
+
+    <a class="link_href" href="#">
+        <div class="icon">
+            <img src="/author/icon/Icons-linkedin.svg" class="icon-1" />
+        </div>
+    </a>
+
+    <a class="link_href" href="#">
+        <div class="icon">
+            <img src="/author/icon/Icons-Youtube.svg" class="icon-1" />
+        </div>
+    </a>
+
+    <a class="link_href" href="#">
+        <div class="icon">
+            <img src="/author/icon/Icons-dribbble.svg" class="icon-1" />
+        </div>
+    </a>
+
+</div>
+                    
                 </div>
 
 
                 <div class="marginer"></div>
-                <div class="left_2"></div>
-                <div class="marginer"></div> 
-                <div class="left_3"></div>
-                <div class="marginer"></div> 
-                <div class="left_4"></div>
-                <div class="marginer"></div> 
-                <div class="left_5"></div>
+                <div class="left_2">
+                    <div class="info-row"><span>Age:</span><strong>20</strong></div>
+                    <div class="info-row"><span>Residence:</span><strong>S. Korea</strong></div>
+                    <div class="info-row"><span>Freelance:</span><strong class="available">Available</strong></div>
+                    <div class="info-row"><span>Address:</span><strong>S. Korea, Busan</strong></div>
+                </div>
+                <div class="marginer"></div>
+                <div class="left_3">
+                    <h2 class="section-title">Languages</h2>
+                    <div class="level-row"><div class="level-label"><span>Uzbek</span><span>100%</span></div><div class="level-track"><span style="width: 100%"></span></div></div>
+                    <div class="level-row"><div class="level-label"><span>Korean</span><span>80%</span></div><div class="level-track"><span style="width: 80%"></span></div></div>
+                    <div class="level-row"><div class="level-label"><span>English</span><span>60%</span></div><div class="level-track"><span style="width: 60%"></span></div></div>
+                </div>
+                <div class="marginer"></div>
+                <div class="left_4">
+                    <h2 class="section-title">Skills</h2>
+                    <div class="level-row"><div class="level-label"><span>Html</span><span>90%</span></div><div class="level-track"><span style="width: 90%"></span></div></div>
+                    <div class="level-row"><div class="level-label"><span>Css</span><span>85%</span></div><div class="level-track"><span style="width: 85%"></span></div></div>
+                    <div class="level-row"><div class="level-label"><span>Js</span><span>80%</span></div><div class="level-track"><span style="width: 80%"></span></div></div>
+                    <div class="level-row"><div class="level-label"><span>NodeJS</span><span>75%</span></div><div class="level-track"><span style="width: 75%"></span></div></div>
+                    <div class="level-row"><div class="level-label"><span>Python</span><span>85%</span></div><div class="level-track"><span style="width: 85%"></span></div></div>
+                </div>
+                <div class="marginer"></div>
+                <div class="left_5">
+                    <h2 class="section-title">Extra Skills</h2>
+                    <ul class="extra-skills">
+                        <li>Bootstrap, Materialize</li>
+                        <li>Styling, Sass</li>
+                        <li>Django, Flask</li>
+                        <li>Git Knowledge</li>
+                    </ul>
+                </div>
                 <div class="marginer"></div> 
              
             </div>
             
             
             
-            <div class="midd_frame"></div>
-            <div class="right_frame"></div>
+            <div class="midd_frame">
+    <div class="midd_top">
+        <div class="midd_top_frame">
+            <h1>I’m <%= user.name %></h1>
+            <h2><span><%= user.profession %></span></h2>
+
+            <p>
+                Lorem Ipsum Dolor Sit Amet, Consectetur Adipisicing Elit.
+                Et, Volutpat Feugiat Placerat Lobortis. Natoque Rutrum Semper
+                Sed Suspendisse Nunc Lectus.
+            </p>
+
+            <a class="hire-button" href="#">
+                Hire Me <span aria-hidden="true">→</span>
+            </a>
+        </div>
+
+        <div class="midd_top_img">
+            <img src="images/Hero.png" alt="Portfolio profile">
+        </div>
+
+        <span class="hero-shape shape-circle-yellow"></span>
+        <span class="hero-shape shape-circle-green"></span>
+        <span class="hero-shape shape-square-blue"></span>
+        <span class="hero-shape shape-square-yellow"></span>
+    </div>
+          <section class="midd_bot">
+    <div class="services-intro">
+        <h2>My Services</h2>
+        <p>
+            Amet Minim Mollit Non Deserunt Ullamco Est Sit Aliqua Dolor
+            Do Amet Sint. Velit Officia Consequat Duis Enim Velit Mollit.
+            Lorem Ipsum
+        </p>
+    </div>
+
+    <div class="service-grid">
+        <article class="service-card">
+            <img src="images/Icons_coding.svg" class="service-icon-img" alt="">
+            <h3>Web Development</h3>
+            <p>Blog, E-Commerce</p>
+        </article>
+
+        <article class="service-card">
+            <img src="images/Icons_illustration.svg" class="service-icon-img" alt="">
+            <h3>UI/UX Design</h3>
+            <p>Mobile App, Website Design</p>
+        </article>
+
+        <article class="service-card">
+            <img src="images/Icons_Microphone.svg" class="service-icon-img" alt="">
+            <h3>Sound Design</h3>
+            <p>Voice Over, Beat Making</p>
+        </article>
+
+        <article class="service-card">
+            <img src="images/Icons_game-development.svg" class="service-icon-img" alt="">
+            <h3>Game Design</h3>
+            <p>Character Design, Props &amp; Objects</p>
+        </article>
+
+        <article class="service-card">
+           <img src="images/Icons_Photographer.svg" class="service-icon-img" alt="">
+            <h3>Photography</h3>
+            <p>Portrait, Product Photography</p>
+        </article>
+
+        <article class="service-card">
+            <h3>Advertising</h3>
+            <p>Lorem Ipsum Dolor Sit Amet, Consectetur Adipisicing Elit. Vitae Nulla Diam In Ac Dictum A Urna Viverra Morbi.</p>
+            <a class="order-link" href="#">ORDER NOW ›</a>
+        </article>
+    </div>
+</section>
+
+</div>
+            <div class="right_frame">
+    <button class="theme-toggle" type="button" aria-label="Theme">
+        <i class="fa fa-adjust" aria-hidden="true"></i>
+    </button>
+
+    <nav class="right-nav">
+        <a href="#" class="right-nav-link active" title="Home">
+            <i class="fa fa-home" aria-hidden="true"></i>
+            <span class="nav-tooltip">Home</span>
+        </a>
+        <a href="#" class="right-nav-link" title="Works">
+            <i class="fa fa-file-image-o" aria-hidden="true"></i>
+            <span class="nav-tooltip">Works</span>
+        </a>
+        <a href="#" class="right-nav-link" title="Education">
+            <i class="fa fa-user" aria-hidden="true"></i>
+            <span class="nav-tooltip">Education</span>
+        </a>
+        <a href="#" class="right-nav-link" title="Portfolio">
+            <i class="fa fa-briefcase" aria-hidden="true"></i>
+            <span class="nav-tooltip">Portfolio</span>
+        </a>
+        <a href="#" class="right-nav-link" title="Blog">
+            <i class="fa fa-pencil" aria-hidden="true"></i>
+            <span class="nav-tooltip">Blog</span>
+        </a>
+        <a href="#" class="right-nav-link" title="Contact">
+            <i class="fa fa-comment" aria-hidden="true"></i>
+            <span class="nav-tooltip">Contact</span>
+        </a>
+    </nav>
+</div>
         </div>
     </div>
 </body>
