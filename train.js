@@ -1,6 +1,39 @@
+////////////// MIT TASK B
+
+function countDigits(text) {
+  let count = 0;
+
+  for (const character of text) {
+    if (character >= "0" && character <= "9") {
+      count++;
+    }
+  }
+
+  return count;
+}
+
+console.log(countDigits("ad2a54y79w6et0sfgb9")); 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 /////// MIT TASK A
 
-function countLetter(letter,word) { // ikki parametirli function yaratdik
+/*function countLetter(letter,word) { // ikki parametirli function yaratdik
 
     let count = 0; // boshlangich qiymatini 0 ga tengladik
     for (let i = 0; 
@@ -13,7 +46,7 @@ function countLetter(letter,word) { // ikki parametirli function yaratdik
  return count; 
 }
 
-console.log(countLetter("c", "succecced")) // natijani console ga chiqarldi
+console.log(countLetter("c", "succecced")) // natijani console ga chiqarldi   */
 
 
 
