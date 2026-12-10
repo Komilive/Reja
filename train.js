@@ -1,6 +1,56 @@
+////////////////////// MIT TASK C
+
+    class Shop {
+  constructor(non, lagmon, cola) {
+    this.non = non;
+    this.lagmon = lagmon;
+    this.cola = cola;
+  }
+
+  qoldiq() {
+    console.log(
+      `Hozir ${new Date().getHours()}:${new Date().getMinutes()} da ${this.non} ta non, ${this.lagmon} ta lag'mon va ${this.cola} ta cola mavjud`
+    );
+  }
+
+  sotish(mahsulot, soni) {
+    if (mahsulot === "non") this.non -= soni;
+    if (mahsulot === "lag'mon") this.lagmon -= soni;
+    if (mahsulot === "cola") this.cola -= soni;
+
+    console.log(`${mahsulot} sotldi`);
+  }
+
+  qabul(mahsulot, soni) {
+    if (mahsulot === "non") this.non += soni;
+    if (mahsulot === "lag'mon") this.lagmon += soni;
+    if (mahsulot === "cola") this.cola += soni;
+
+    console.log(`${mahsulot} qabul qilindi`);
+  }
+}
+
+const shop = new Shop(4, 5, 2);
+
+shop.qoldiq();
+shop.sotish("non", 3);
+shop.qabul("cola", 4);
+shop.qoldiq();
+
+
+
+
+
+
+
+
+
+
+
+
 ////////////// MIT TASK B
 
-function countDigits(text) {
+/*function countDigits(text) {
   let count = 0;
 
   for (const character of text) {
@@ -12,7 +62,7 @@ function countDigits(text) {
   return count;
 }
 
-console.log(countDigits("ad2a54y79w6et0sfgb9")); 
+console.log(countDigits("ad2a54y79w6et0sfgb9")); */
 
 
 
