@@ -1,6 +1,59 @@
+//////////////////////// MIT TASK  D
+
+function checkContent(first, second) {
+  if(first.length !== second.length) {
+    return false;
+  }
+
+  const  firstLetters = first.split("");
+  const  secondLetters = second.split("");
+
+   const firstSorted = firstLetters.sort().join("");
+  const secondSorted = secondLetters.sort().join("");
+
+  return firstSorted === secondSorted;
+
+
+}
+
+console.log(checkContent("rubob", "bobur"));
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ////////////////////// MIT TASK C
 
-    class Shop {
+ 
+/* class Shop {
   constructor(non, lagmon, cola) {
     this.non = non;
     this.lagmon = lagmon;
@@ -35,7 +88,7 @@ const shop = new Shop(4, 5, 2);
 shop.qoldiq();
 shop.sotish("non", 3);
 shop.qabul("cola", 4);
-shop.qoldiq();
+shop.qoldiq(); */
 
 
 
