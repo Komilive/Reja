@@ -66,11 +66,16 @@ app.post("/edit-item", (req, res) => {
 });
 
 app.post("/delete-all", (req, res) => {
-    if(req.body.delete_all) {
-        db.collection("plans").deleteMany(function() {
-           res.json({ state: "hamma rejalar ochirildi"}); 
-        });
+  if (!req.body.delete_all) {
+    return res.status(400).json({ state: "so‘rov noto‘g‘ri" });
+  }
+
+  db.collection("plans").deleteMany({}, (err) => {
+    if (err) {
+      return res.status(500).json({ state: "o‘chirishda xato" });
     }
+    res.json({ state: "Hamma rejalar o‘chirildi" });
+  });
 });
 
 
