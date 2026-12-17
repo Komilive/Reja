@@ -1,6 +1,46 @@
+////////////////////// MIT TASK F
+
+function findDoublers(text) {
+  let seen = "";
+
+  for (const letter of text) {
+    if (seen.includes(letter)) {
+      return true;
+    } 
+
+    seen += letter;
+  }
+
+  return false;
+}
+
+console.log(findDoublers("bella"));
+console.log(findDoublers("doubles"))
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 //////////////////////// MIT TASK  D
 
-function checkContent(first, second) {
+ /*function checkContent(first, second) {
   if(first.length !== second.length) {
     return false;
   }
@@ -18,36 +58,7 @@ function checkContent(first, second) {
 
 console.log(checkContent("rubob", "bobur"));
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+*/
 
 
 ////////////////////// MIT TASK C
