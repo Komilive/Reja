@@ -1,21 +1,63 @@
-////////////////////// MIT TASK F
+  /////////////////////////// MIT TASK K
 
-function findDoublers(text) {
-  let seen = "";
+  function countVowels(text) {
+    let count = 0;
+    const vowels = "aeiou";
 
-  for (const letter of text) {
-    if (seen.includes(letter)) {
-      return true;
-    } 
+    for (const letter of text.toLowerCase()) {
 
-    seen += letter;
+      if(vowels.includes(letter)) {
+        count++;
+      }
+    }
+
+    return count;
   }
 
-  return false;
-}
+  console.log(countVowels("elevene"));
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  /* ////////////////////// MIT TASK F
 
-console.log(findDoublers("bella"));
-console.log(findDoublers("doubles"))
+  function findDoublers(text) {
+    let seen = "";
+
+    for (const letter of text) {
+      if (seen.includes(letter)) {
+        return true;
+      } 
+
+      seen += letter;
+    }
+
+    return false;
+  }
+
+  console.log(findDoublers("bella"));
+  console.log(findDoublers("doubles"))
+  */
 
 
 
